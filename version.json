@@ -1,0 +1,13 @@
+{
+  "version": "3.6",
+  "version_str": "v3.6",
+  "download_url": "https://pan.quark.cn/s/你的夸克分享码",
+  "release_page": "https://pan.quark.cn/s/你的夸克分享码",
+  "update_log": [
+    "新增：软件自动更新检测功能",
+    "优化：去重算法性能提升",
+    "修复：某些文件名解析异常的问题"
+  ],
+  "force_update": false,
+  "publish_date": "2026-06-04"
+}
