@@ -1,8 +1,9 @@
 {
   "version": "3.6",
   "version_str": "v3.6",
-  "download_url": "https://pan.quark.cn/s/你的夸克分享码",
-  "release_page": "https://pan.quark.cn/s/你的夸克分享码",
+  "download_url": "https://url04.ctfile.com/f/47591004-17569805897750-1709bd?p=4922",
+  "download_password": "4922",
+  "release_page": "https://url04.ctfile.com/f/47591004-17569805897750-1709bd?p=4922",
   "update_log": [
     "新增：软件自动更新检测功能",
     "优化：去重算法性能提升",
